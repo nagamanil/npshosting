@@ -1,0 +1,6 @@
+{
+  "name": "NexusVPS",
+  "description": "High-performance trading and forex VPS hosting across global server locations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
